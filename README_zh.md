@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/JYbestow/aloha-lerobot-act-robustness">
+  <a href="https://github.com/JYbestow/aloha-vla-manipulation-benchmark">
     <img src="https://img.shields.io/badge/代表作仓库-ALOHA_VLA_Benchmark-0969DA?style=for-the-badge&logo=github&logoColor=white" alt="代表作仓库" />
   </a>
   <a href="mailto:2101939415@qq.com">
