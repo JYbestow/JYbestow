@@ -2,7 +2,7 @@
   <a href="https://github.com/JYbestow">English</a> | <strong>简体中文</strong>
 </div>
 
-# 黄靖宇（Jingyu Huang）
+# JYbestow
 
 **浙江大学 · 机械工程 2027 届本科在读**（已获本校免试攻读研究生资格）  
 中国 · 杭州 ｜ 具身智能与机器人操作方向
