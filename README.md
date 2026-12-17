@@ -26,9 +26,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,pytorch,ros,opencv,linux,git,github,latex,unity,vscode&theme=dark&perline=10" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python,pytorch,ros,opencv,linux,git,github,latex,unity,vscode&theme=light&perline=10" />
-    <img src="https://skillicons.dev/icons?i=python,pytorch,ros,opencv,linux,git,github,latex,unity,vscode&theme=light&perline=10" alt="Tech Stack Icons" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python%2Cpytorch%2Cros%2Copencv%2Clinux%2Cgit%2Cgithub%2Clatex%2Cunity%2Cvscode&theme=dark&perline=10" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python%2Cpytorch%2Cros%2Copencv%2Clinux%2Cgit%2Cgithub%2Clatex%2Cunity%2Cvscode&theme=light&perline=10" />
+    <img src="https://skillicons.dev/icons?i=python%2Cpytorch%2Cros%2Copencv%2Clinux%2Cgit%2Cgithub%2Clatex%2Cunity%2Cvscode&theme=light&perline=10" alt="Tech Stack Icons" />
   </picture>
 </p>
 
